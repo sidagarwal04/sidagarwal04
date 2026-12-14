@@ -1,72 +1,87 @@
-<div align="center">
-  <img src="assets/sid.webp" width="148" alt="Siddhant Agarwal speaking" />
-  <h1>Siddhant Agarwal</h1>
-  <p><strong>Telling tech tales &amp; shipping for builders.</strong></p>
-  <p>
-    Senior Developer Relations Advocate, APJ at
-    <a href="https://clickhouse.com">ClickHouse</a>
-    · Bengaluru
-  </p>
-  <p><code>(Sid)-[:LOVES]-&gt;(:LEGO)</code></p>
-  <p>
-    <a href="https://meetsid.dev"><strong>meetsid.dev</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/sidagarwal04/">LinkedIn</a>
-    &nbsp;·&nbsp;
-    <a href="https://x.com/sidagarwal04">X</a>
-    &nbsp;·&nbsp;
-    <a href="https://www.youtube.com/@sidagarwal04">YouTube</a>
-    &nbsp;·&nbsp;
-    <a href="mailto:contact@meetsid.dev">contact@meetsid.dev</a>
-  </p>
-</div>
+<a href="https://meetsid.dev"><img src="assets/notebook.webp" width="100%" alt="Hi, I’m Sid. Telling tech tales. Shipping for builders. Siddhant Agarwal, Bengaluru." /></a>
 
-I lead developer engagement across Asia-Pacific and Japan at [ClickHouse](https://clickhouse.com). The job is to make real-time analytics feel obvious to the people who build with it. The rest of the time I write, speak, and ship.
+<p align="center">
+  <a href="https://meetsid.dev"><strong>meetsid.dev</strong></a> &nbsp;·&nbsp;
+  <a href="https://meetsid.dev/talks">Talks</a> &nbsp;·&nbsp;
+  <a href="https://meetsid.dev/codelabs">Codelabs</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sidagarwal04/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://x.com/sidagarwal04">X</a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@sidagarwal04">YouTube</a>
+</p>
 
-**Local to Global** is the whole method. A student community in a new city. A meetup that outgrows the room. An itch that becomes a product someone else needed too.
+I’m **Siddhant Agarwal**, a Senior Developer Relations Advocate at [ClickHouse](https://clickhouse.com). I work with developers across Asia-Pacific and Japan on real-time analytics. Back home in Bengaluru, I co-created [AgentsNexus](https://agentsnexus.io/).
+
+Some of my favorite projects start with a question from the room. At the ClickHouse Click-a-thon, it was *“How many cups of coffee and tea did we go through?”* So I built [Brewnchmark](https://brewnchmark.netlify.app/). Everyone guesses on their phones, and a SQL query reveals the winners on the big screen.
+
+## Monthly Vibe Builds · 2026
+
+I crossed out ~~MVP~~ in my notebook and wrote **MVB**. It stands for **Monthly Vibe Builds** (one app a month) and **Minimal Viable Builds** (solve one problem and keep it free).
+
+**10 of 12 live** · Pick a card marked ↗ to try an app. I’m saving **12/12** for **Fit Wrapped** in December.
+
+<p align="center">
+  <a href="https://currency-plus.netlify.app/"><img width="32%" src="assets/mvb/01.webp" alt="January · Currency Plus — convert several currencies at once" /></a>
+  <a href="https://sync-horizon.netlify.app/"><img width="32%" src="assets/mvb/02.webp" alt="February · SyncHorizon — compare time zones" /></a>
+  <a href="https://qrgen.meetsid.dev/"><img width="32%" src="assets/mvb/03.webp" alt="March · QRgen — make custom QR codes" /></a>
+  <br />
+  <a href="https://showflix-gd.netlify.app/"><img width="32%" src="assets/mvb/04.webp" alt="April · ShowFlix — browse Google Drive as a gallery" /></a>
+  <a href="https://owenow.netlify.app/"><img width="32%" src="assets/mvb/05.webp" alt="May · OweNow — split group expenses" /></a>
+  <a href="https://soothr.netlify.app/"><img width="32%" src="assets/mvb/06.webp" alt="June · Soothr — play white noise offline" /></a>
+  <br />
+  <a href="https://brewnchmark.netlify.app/"><img width="32%" src="assets/mvb/07.webp" alt="July · Brewnchmark — guess the hackathon coffee and tea count" /></a>
+  <a href="https://meridian.meetsid.dev/"><img width="32%" src="assets/mvb/08.webp" alt="August · Meridian — animate a trip on a map" /></a>
+  <a href="https://raffle-web.netlify.app/"><img width="32%" src="assets/mvb/09.webp" alt="September · Raffle — draw a winner live at a meetup" /></a>
+  <br />
+  <a href="https://namma-mario.netlify.app/"><img width="32%" src="assets/mvb/10.webp" alt="October · Namma Mario — play through Bengaluru" /></a>
+  <img width="32%" src="assets/mvb/11.webp" alt="November · Build 11 is still in the notebook" />
+  <img width="32%" src="assets/mvb/12.webp" alt="December · Fit Wrapped, planned for build 12 of 12" />
+</p>
+
+[Read the stories behind the builds →](https://meetsid.dev/mvb-2026)
+
+<details>
+<summary><strong>Browse the apps and source code</strong></summary>
+
+| Month | Live app | What you can do | Source |
+| --- | --- | --- | --- |
+| Jan | [Currency Plus](https://currency-plus.netlify.app/) | Type in one currency and see all the others update. | [Code](https://github.com/sidagarwal04/currency_plus) |
+| Feb | [SyncHorizon](https://sync-horizon.netlify.app/) | Find a meeting time across cities, including daylight saving. | [Code](https://github.com/sidagarwal04/SyncHorizon) |
+| Mar | [QRgen](https://qrgen.meetsid.dev/) | Style a QR code and export it without signing up. | [Code](https://github.com/sidagarwal04/qrgen) |
+| Apr | [ShowFlix](https://showflix-gd.netlify.app/) | Turn a Google Drive folder into a gallery. | [Code](https://github.com/sidagarwal04/showflix) |
+| May | [OweNow](https://owenow.netlify.app/) | Split trip expenses without becoming the group accountant. | [Code](https://github.com/sidagarwal04/OweNow) |
+| Jun | [Soothr](https://soothr.netlify.app/) | Start white noise offline, one-handed, at 3 AM. | [Code](https://github.com/sidagarwal04/soothr) |
+| Jul | [Brewnchmark](https://brewnchmark.netlify.app/) | Run a live guessing game at a hackathon. | — |
+| Aug | [Meridian](https://meridian.meetsid.dev/) | Turn a route into a video on a map or 3D globe. | [Code](https://github.com/sidagarwal04/meridian-app) |
+| Sep | [Raffle](https://raffle-web.netlify.app/) | Share a room code and draw a winner on the big screen. | [Code](https://github.com/sidagarwal04/raffle) |
+| Oct | [Namma Mario](https://namma-mario.netlify.app/) | Run from Church Street to Silk Board on filter kaapi. | — |
+
+</details>
+
+## Beyond the notebook
+
+- **Cricket fans:** [Boundary Graph](https://github.com/sidagarwal04/boundary-graph) lets you compare IPL batters and bowlers, ball by ball, in Neo4j. [How I built it](https://medium.com/neo4j/boundary-graph-exploring-the-ipl-through-the-lens-of-graphs-bed4a5096447)
+- **Story lovers:** [Mahabharata](https://github.com/sidagarwal04/mahabharata-genai) maps the characters in the epic so you can ask how they’re connected.
+- **Agent builders:** [GraphRAG agents](https://github.com/sidagarwal04/neo4j-adk-multiagents) use Google ADK, Neo4j and MCP for investment research. [Try the codelab](https://meetsid.dev/codelabs/codelab-graphrag-agents-adk)
+
+**My toolkit:** ClickHouse SQL · Neo4j & Cypher · Python · TypeScript · Vue & Nuxt · Haystack · LangChain · Docker
+
+## On my bookshelf
 
 <table>
   <tr>
-    <td align="center" width="25%"><strong>10+ yrs</strong><br/>DevRel &amp; ecosystems</td>
-    <td align="center" width="25%"><strong>9 / 12</strong><br/>apps shipped in 2026</td>
-    <td align="center" width="25%"><strong>4</strong><br/>books &amp; reviews</td>
-    <td align="center" width="25%"><strong>72</strong><br/>talks on the record</td>
-  </tr>
-</table>
-
-## Monthly Vibe Builds
-
-Twelve months, twelve apps. Each one starts from a real itch, gets stripped to its core, and ships the same month. No PRD. No paywalls.
-
-| | | |
-|---|---|---|
-| **10 · Oct** | [**Namma Mario**](https://namma-mario.netlify.app/) | A Bengaluru platformer. Church Street, Cubbon Park, Silk Board. Filter kaapi instead of Super Stars. |
-| **08 · Aug** | [**Meridian**](https://meridian.meetsid.dev/) | Any journey, turned into a cinematic 3D globe or 2D map. |
-| **07 · Jul** | [**Brewnchmark**](https://brewnchmark.netlify.app/) | A hackathon coffee-and-tea reveal, dressed as a SQL terminal. |
-| **06 · Jun** | [**Soothr**](https://soothr.netlify.app/) | Offline white noise for 3 AM, built for one hand. |
-| **05 · May** | [**OweNow**](https://owenow.netlify.app/) | Split a trip without becoming the group accountant. |
-| **04 · Apr** | [**ShowFlix**](https://showflix-gd.netlify.app/) | Google Drive, browsed like a screening room. |
-| **03 · Mar** | [**QRgen**](https://qrgen.meetsid.dev/) | Styled QR codes. No account, no paywall. |
-| **02 · Feb** | [**SyncHorizon**](https://sync-horizon.netlify.app/) | Timezones, with daylight saving already handled. |
-| **01 · Jan** | [**Currency Plus**](https://currency-plus.netlify.app/) | Every currency at once, updating as you type. |
-
-The full year is at [meetsid.dev/mvb-2026](https://meetsid.dev/mvb-2026). Source for a few of them: [Meridian](https://github.com/sidagarwal04/meridian-app), [Soothr](https://github.com/sidagarwal04/soothr), [Currency Plus](https://github.com/sidagarwal04/currency_plus).
-
-## Books
-
-<table>
-  <tr>
-    <td width="220" valign="top">
+    <td width="26%" align="center">
       <a href="https://www.amazon.com/Building-Neo4j-Powered-Applications-LLMs-recommendations/dp/1836206232/">
-        <img src="https://github.com/user-attachments/assets/cb4973c5-f563-41fe-9bdd-d4d2d0caed72" width="200" alt="Building Neo4j-Powered Applications with LLMs" />
+        <img src="assets/neo4j-llms.webp" width="160" alt="Building Neo4j-Powered Applications with LLMs" />
       </a>
     </td>
     <td valign="top">
       <h3>Building Neo4j-Powered Applications with LLMs</h3>
-      <p>Author, with Ravindranatha Anthapu · Packt · June 2025</p>
-      <p>LLM-driven search and recommendations with Haystack, LangChain4j, and Spring AI. How to make a model answer from a graph instead of a guess.</p>
+      <p>Co-authored with Ravindranatha Anthapu · Packt, 2025</p>
+      <p>Build search and recommendation systems with Neo4j, Haystack, LangChain4j and Spring AI.</p>
       <p>
-        <a href="https://www.amazon.com/Building-Neo4j-Powered-Applications-LLMs-recommendations/dp/1836206232/"><strong>Amazon</strong></a>
+        <a href="https://github.com/PacktPublishing/Building-Neo4j-Powered-Applications-with-LLMs"><strong>Example code</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://www.amazon.com/Building-Neo4j-Powered-Applications-LLMs-recommendations/dp/1836206232/">Amazon</a>
         &nbsp;·&nbsp;
         <a href="https://www.packtpub.com/en-us/product/building-neo4j-powered-applications-with-llms-9781836206231">Packt</a>
         &nbsp;·&nbsp;
@@ -76,27 +91,28 @@ The full year is at [meetsid.dev/mvb-2026](https://meetsid.dev/mvb-2026). Source
   </tr>
 </table>
 
-Technical reviewer on three more:
+<details>
+<summary>Three more books I worked on as a technical reviewer</summary>
 
 <table>
   <tr>
     <td align="center" width="33%" valign="top">
       <a href="https://link.springer.com/book/9798868823541">
-        <img src="assets/python-psychology.webp" height="230" alt="Python for Psychology, Social Sciences, and Education" />
+        <img src="assets/python-psychology.webp" width="140" alt="Python for Psychology, Social Sciences, and Education" />
       </a>
       <br/>
       <sub><strong>Python for Psychology, Social Sciences, and Education</strong><br/>Apress · 2026</sub>
     </td>
     <td align="center" width="33%" valign="top">
       <a href="https://link.springer.com/book/9798868811869">
-        <img src="assets/youth-mental-health.webp" height="230" alt="Revolutionizing Youth Mental Health with Ethical AI" />
+        <img src="assets/youth-mental-health.webp" width="140" alt="Revolutionizing Youth Mental Health with Ethical AI" />
       </a>
       <br/>
       <sub><strong>Revolutionizing Youth Mental Health with Ethical AI</strong><br/>Apress · 2025</sub>
     </td>
     <td align="center" width="33%" valign="top">
       <a href="https://orangeava.in/products/graph-data-science-with-python-and-neo4j">
-        <img src="assets/gds-py-neo4j.jpg" height="230" alt="Graph Data Science with Python and Neo4j" />
+        <img src="assets/gds-py-neo4j.jpg" width="160" alt="Graph Data Science with Python and Neo4j" />
       </a>
       <br/>
       <sub><strong>Graph Data Science with Python and Neo4j</strong><br/>Orange AVA · 2024</sub>
@@ -106,66 +122,33 @@ Technical reviewer on three more:
 
 <p align="center"><a href="https://meetsid.dev/publications">All books on meetsid.dev →</a></p>
 
-## Field notes
-
-- [The Model Gets the Headlines. The Database Wins the Race.](https://medium.com/clickhousedb/the-model-gets-the-headlines-the-database-wins-the-race-3099160978cc) — why the model is the poster and the database is the result.
-- [What a Developer Relations Career Actually Looks Like](https://blogs.polariscampus.com/blog/developer-relations-career) — a candid conversation with Polaris Tech Stories.
-- [Polyglot Persistence — Not Just an Exotic Idea Anymore](https://www.dqindia.com/interview/polyglot-persistence-not-just-an-exotic-idea-anymore-11149790) — DataQuest, on specialized databases going mainstream.
-- [DevRel Doesn't Scale by Accident](https://sidagarwal04.medium.com/devrel-doesnt-scale-by-accident-a-3-year-journey-building-apac-devrel-community-at-neo4j-21422d5cc2aa) — three and a half years building Neo4j across APAC.
-- [Boundary Graph: the IPL, through a graph](https://medium.com/neo4j/boundary-graph-exploring-the-ipl-through-the-lens-of-graphs-bed4a5096447) — ball-by-ball cricket as a knowledge graph.
-
-[Writing](https://meetsid.dev/blogs) · [Press](https://meetsid.dev/news)
-
-## On stage
-
-72 talks on real-time analytics, GraphRAG, generative AI, and what it actually takes to grow a developer ecosystem. Recordings are on [this playlist](https://www.youtube.com/playlist?list=PLSw4ttUqWj85SA4XfXP7jNPvOryy5PPPl). The full list, including what's next, is on [meetsid.dev/talks](https://meetsid.dev/talks).
-
-## Selected code
-
-| | |
-|---|---|
-| [**Boundary Graph**](https://github.com/sidagarwal04/boundary-graph) | IPL analytics on a Neo4j knowledge graph. Nuxt, FastAPI, ball by ball. |
-| [**Mahabharata**](https://github.com/sidagarwal04/mahabharata-genai) | The epic, made queryable. A graph, plus a GenAI guide through it. |
-| [**GraphRAG agents**](https://github.com/sidagarwal04/neo4j-adk-multiagents) | Multi-agent research with Google ADK, Neo4j, and MCP. |
-
-Hands-on versions of the same ideas live as [codelabs](https://meetsid.dev/codelabs).
-
-## The arc
-
-<details>
-<summary>A decade of ecosystems, in one place</summary>
-
-<br/>
-
-**[ClickHouse](https://clickhouse.com)** — Senior Developer Relations Advocate, APJ · 2026–  
-Community, advocacy, and technical storytelling for real-time analytics across Asia-Pacific and Japan.
-
-**[Neo4j](https://neo4j.com)** — Developer Relations Lead, APAC · 2022–2026  
-Nine chapters. A GenAI-first community motion. 165% meetup growth and 200%+ community growth, and the bridge between APAC developers and product.
-
-**[Open Financial Technologies](https://open.money/)** — Lead, Developer Relations and Business Strategy · 2021–2022  
-India's first developer community around fintech and embedded finance, built for Zwitch.
-
-**[Google](https://developers.google.com/)** — Program Manager · 2019–2021  
-270+ Developer Student Clubs across 120+ cities. Build for Digital India with MeitY. TensorFlow User Groups across the country.
-
-Before that, ecosystem programs at Beahead, and the Java SDK at IBM.
-
 </details>
 
-## Working with
+## From the stage and the blog
 
-ClickHouse · SQL & real-time OLAP · Neo4j · GraphRAG · GenAI & agents · Python · LangChain · Haystack · Google Cloud · AWS · Azure · TypeScript
+In 2026, we brought 600+ builders together in Bengaluru for two days of talks at **AgentsNexus**. [Watch the highlights](https://youtu.be/qiS_CMe_QFE) or [read the organizer’s story](https://sidagarwal04.medium.com/from-the-organizers-desk-the-agentsnexus-story-21e8c8b2e851).
+
+- [The Model Gets the Headlines. The Database Wins the Race.](https://medium.com/clickhousedb/the-model-gets-the-headlines-the-database-wins-the-race-3099160978cc)
+- [What a Developer Relations Career Actually Looks Like](https://blogs.polariscampus.com/blog/developer-relations-career)
+- [DevRel Doesn’t Scale by Accident](https://sidagarwal04.medium.com/devrel-doesnt-scale-by-accident-a-3-year-journey-building-apac-devrel-community-at-neo4j-21422d5cc2aa)
+
+[Talk recordings](https://www.youtube.com/playlist?list=PLSw4ttUqWj85SA4XfXP7jNPvOryy5PPPl) · [All writing](https://meetsid.dev/blogs) · [Press](https://meetsid.dev/news)
+
+<details>
+<summary><strong>Local to Global</strong> · My path from IBM to ClickHouse</summary>
+
+I started on the **IBM** Java SDK, then ran developer programs at **Beahead**. At **Google**, I worked with the leads of 270+ Developer Student Clubs across 120+ Indian cities. They built software for local businesses and taught their peers to do the same.
+
+That’s what **Local to Global** means to me: help local organizers run things themselves and share what works with the next city. I took that approach to fintech at **Open**, to nine **Neo4j** chapters across APAC, and now to the **ClickHouse** community across APJ.
 
 Former Google Developer Expert, AI/ML · ACM Distinguished Speaker · Neo4j Certified Professional · CMX Community Industry Awards, 2021 Global Finalist · Advisory Board, UPES School of Computer Science
+
+</details>
 
 ---
 
 <div align="center">
-  <p>
-    Speaking invitations, ecosystem collaborations, advisory, or a proper argument about databases.
-    <br/>
-    <a href="mailto:contact@meetsid.dev"><strong>contact@meetsid.dev</strong></a>
-  </p>
-  <p><em>Bridging local innovations to global opportunities.</em></p>
+  <p><strong>What’s the one app you wish existed at your last meetup?</strong><br />
+  <a href="mailto:contact@meetsid.dev">Send me the idea</a> · <a href="https://meetsid.dev/contact">Invite me to speak</a></p>
+  <code>(Sid)-[:LOVES]-&gt;(:LEGO)</code>
 </div>
