@@ -17,43 +17,42 @@ Some of my favorite projects start with a question from the room. At the ClickHo
 
 I crossed out ~~MVP~~ in my notebook and wrote **MVB**. It stands for **Monthly Vibe Builds** (one app a month) and **Minimal Viable Builds** (solve one problem and keep it free).
 
-**10 of 12 live** · Pick a card marked ↗ to try an app. I’m saving **12/12** for **Fit Wrapped** in December.
+**11/12 live** · Try an app below. December’s [Fit Wrapped](https://fit-wrapped.netlify.app/) turns your steps, workouts and personal bests into a year in review.
 
 <p align="center">
-  <a href="https://currency-plus.netlify.app/"><img width="32%" src="assets/mvb/01.webp" alt="January · Currency Plus — convert several currencies at once" /></a>
-  <a href="https://sync-horizon.netlify.app/"><img width="32%" src="assets/mvb/02.webp" alt="February · SyncHorizon — compare time zones" /></a>
-  <a href="https://qrgen.meetsid.dev/"><img width="32%" src="assets/mvb/03.webp" alt="March · QRgen — make custom QR codes" /></a>
+  <a href="https://currency-plus.netlify.app/"><img width="152" src="assets/mvb/01.webp" alt="January · Currency Plus — convert several currencies at once" /></a>
+  <a href="https://sync-horizon.netlify.app/"><img width="152" src="assets/mvb/02.webp" alt="February · SyncHorizon — compare time zones" /></a>
+  <a href="https://qrgen.meetsid.dev/"><img width="152" src="assets/mvb/03.webp" alt="March · QRgen — make custom QR codes" /></a>
+  <a href="https://showflix-gd.netlify.app/"><img width="152" src="assets/mvb/04.webp" alt="April · ShowFlix — browse Google Drive as a gallery" /></a>
   <br />
-  <a href="https://showflix-gd.netlify.app/"><img width="32%" src="assets/mvb/04.webp" alt="April · ShowFlix — browse Google Drive as a gallery" /></a>
-  <a href="https://owenow.netlify.app/"><img width="32%" src="assets/mvb/05.webp" alt="May · OweNow — split group expenses" /></a>
-  <a href="https://soothr.netlify.app/"><img width="32%" src="assets/mvb/06.webp" alt="June · Soothr — play white noise offline" /></a>
+  <a href="https://owenow.netlify.app/"><img width="152" src="assets/mvb/05.webp" alt="May · OweNow — split group expenses" /></a>
+  <a href="https://soothr.netlify.app/"><img width="152" src="assets/mvb/06.webp" alt="June · Soothr — play white noise offline" /></a>
+  <a href="https://brewnchmark.netlify.app/"><img width="152" src="assets/mvb/07.webp" alt="July · Brewnchmark — guess the hackathon coffee and tea count" /></a>
+  <a href="https://meridian.meetsid.dev/"><img width="152" src="assets/mvb/08.webp" alt="August · Meridian — animate a trip on a map" /></a>
   <br />
-  <a href="https://brewnchmark.netlify.app/"><img width="32%" src="assets/mvb/07.webp" alt="July · Brewnchmark — guess the hackathon coffee and tea count" /></a>
-  <a href="https://meridian.meetsid.dev/"><img width="32%" src="assets/mvb/08.webp" alt="August · Meridian — animate a trip on a map" /></a>
-  <a href="https://raffle-web.netlify.app/"><img width="32%" src="assets/mvb/09.webp" alt="September · Raffle — draw a winner live at a meetup" /></a>
-  <br />
-  <a href="https://namma-mario.netlify.app/"><img width="32%" src="assets/mvb/10.webp" alt="October · Namma Mario — play through Bengaluru" /></a>
-  <img width="32%" src="assets/mvb/11.webp" alt="November · Build 11 is still in the notebook" />
-  <img width="32%" src="assets/mvb/12.webp" alt="December · Fit Wrapped, planned for build 12 of 12" />
+  <a href="https://raffle-web.netlify.app/"><img width="152" src="assets/mvb/09.webp" alt="September · Raffle — draw a winner live at a meetup" /></a>
+  <a href="https://namma-mario.netlify.app/"><img width="152" src="assets/mvb/10.webp" alt="October · Namma Mario — play through Bengaluru" /></a>
+  <a href="https://fit-wrapped.netlify.app/"><img width="152" src="assets/mvb/12.webp" alt="December · Fit Wrapped — share your fitness year in review" /></a>
 </p>
 
 [Read the stories behind the builds →](https://meetsid.dev/mvb-2026)
 
 <details>
-<summary><strong>Browse the apps and source code</strong></summary>
+<summary><strong>Browse 11 live apps and 9 public repositories</strong></summary>
 
-| Month | Live app | What you can do | Source |
-| --- | --- | --- | --- |
-| Jan | [Currency Plus](https://currency-plus.netlify.app/) | Type in one currency and see all the others update. | [Code](https://github.com/sidagarwal04/currency_plus) |
-| Feb | [SyncHorizon](https://sync-horizon.netlify.app/) | Find a meeting time across cities, including daylight saving. | [Code](https://github.com/sidagarwal04/SyncHorizon) |
-| Mar | [QRgen](https://qrgen.meetsid.dev/) | Style a QR code and export it without signing up. | [Code](https://github.com/sidagarwal04/qrgen) |
-| Apr | [ShowFlix](https://showflix-gd.netlify.app/) | Turn a Google Drive folder into a gallery. | [Code](https://github.com/sidagarwal04/showflix) |
-| May | [OweNow](https://owenow.netlify.app/) | Split trip expenses without becoming the group accountant. | [Code](https://github.com/sidagarwal04/OweNow) |
-| Jun | [Soothr](https://soothr.netlify.app/) | Start white noise offline, one-handed, at 3 AM. | [Code](https://github.com/sidagarwal04/soothr) |
-| Jul | [Brewnchmark](https://brewnchmark.netlify.app/) | Run a live guessing game at a hackathon. | — |
-| Aug | [Meridian](https://meridian.meetsid.dev/) | Turn a route into a video on a map or 3D globe. | [Code](https://github.com/sidagarwal04/meridian-app) |
-| Sep | [Raffle](https://raffle-web.netlify.app/) | Share a room code and draw a winner on the big screen. | [Code](https://github.com/sidagarwal04/raffle) |
-| Oct | [Namma Mario](https://namma-mario.netlify.app/) | Run from Church Street to Silk Board on filter kaapi. | — |
+| Month | Launch app | What it does | Source |
+| :--- | :--- | :--- | :---: |
+| Jan | [Currency Plus](https://currency-plus.netlify.app/) | Convert several currencies at once. | [Code](https://github.com/sidagarwal04/currency_plus) |
+| Feb | [SyncHorizon](https://sync-horizon.netlify.app/) | Compare local times across cities. | [Code](https://github.com/sidagarwal04/SyncHorizon) |
+| Mar | [QRgen](https://qrgen.meetsid.dev/) | Design and export custom QR codes. | [Code](https://github.com/sidagarwal04/qrgen) |
+| Apr | [ShowFlix](https://showflix-gd.netlify.app/) | Browse Google Drive as a media gallery. | [Code](https://github.com/sidagarwal04/showflix) |
+| May | [OweNow](https://owenow.netlify.app/) | Split expenses and settle up with friends. | [Code](https://github.com/sidagarwal04/OweNow) |
+| Jun | [Soothr](https://soothr.netlify.app/) | Play white noise offline with a sleep timer. | [Code](https://github.com/sidagarwal04/soothr) |
+| Jul | [Brewnchmark](https://brewnchmark.netlify.app/) | Guess the hackathon coffee and tea count. | Private |
+| Aug | [Meridian](https://meridian.meetsid.dev/) | Animate a trip on a map or 3D globe. | [Code](https://github.com/sidagarwal04/meridian-app) |
+| Sep | [Raffle](https://raffle-web.netlify.app/) | Draw a winner live at a meetup. | [Code](https://github.com/sidagarwal04/raffle) |
+| Oct | [Namma Mario](https://namma-mario.netlify.app/) | Race across Bengaluru on filter kaapi. | Private |
+| Dec | [Fit Wrapped](https://fit-wrapped.netlify.app/) | Share your year in steps and workouts. | [Code](https://github.com/sidagarwal04/fit-wrapped) |
 
 </details>
 
